@@ -1,0 +1,88 @@
+{
+  "exportedAt": "2026-12-16T09:22:19.635Z",
+  "participants": [
+    "Elena Vance",
+    "Marcus Chen",
+    "Priya Patel",
+    "Liam O’Connor",
+    "Sofia Morales",
+    "Noah Takahashi",
+    "Amara Okafor",
+    "Lucas Lindqvist",
+    "Hannah Kim",
+    "Mateo Silva"
+  ],
+  "prizes": [
+    {
+      "id": "prize_grand",
+      "name": "Grand Prize Trophy",
+      "quantity": 1,
+      "remaining": 1,
+      "accentColor": "#f59e0b",
+      "sound": {
+        "preset": "victory_fanfare"
+      }
+    },
+    {
+      "id": "prize_voucher",
+      "name": "$50 Gift Voucher",
+      "quantity": 3,
+      "remaining": 3,
+      "accentColor": "#10b981",
+      "sound": {
+        "preset": "jackpot_chime"
+      }
+    },
+    {
+      "id": "prize_mystery",
+      "name": "Mystery Gift Box",
+      "quantity": null,
+      "remaining": null,
+      "accentColor": "#3b82f6",
+      "sound": {
+        "preset": "applause_bell"
+      }
+    }
+  ],
+  "background": {
+    "stageMode": "preset",
+    "stagePresetId": "midnight_velvet",
+    "stageSolidColor": "#0f172a",
+    "stageImageBlur": 0,
+    "stageOverlayOpacity": 0.45,
+    "wheelPaletteId": "jewel_show",
+    "customSliceColors": [
+      "#d97706",
+      "#059669",
+      "#2563eb",
+      "#dc2626",
+      "#7c3aed",
+      "#0891b2"
+    ],
+    "wheelSliceOpacity": 0.85,
+    "hubLabel": "SPIN",
+    "hubColor": "#0f172a",
+    "rimColor": "#1e293b",
+    "uiSurfaceMode": "dark"
+  },
+  "spinSettings": {
+    "spinDurationSec": 6,
+    "enableTickSound": true,
+    "defaultWinSound": {
+      "preset": "victory_fanfare"
+    },
+    "removeWinnerAfterSpin": false,
+    "autoAdvancePrize": true,
+    "confettiEnabled": true
+  },
+  "history": [
+    {
+      "id": "spin_1797412873804",
+      "timestamp": 1797412873804,
+      "winnerName": "Sofia Morales",
+      "prizeId": null,
+      "prizeName": "Name Draw",
+      "participantCountAtSpin": 10
+    }
+  ]
+}
