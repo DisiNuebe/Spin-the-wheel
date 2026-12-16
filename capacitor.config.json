@@ -1,0 +1,8 @@
+{
+  "appId": "com.spincraft.prizewheel",
+  "appName": "SpinCraft Prize Wheel",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}
